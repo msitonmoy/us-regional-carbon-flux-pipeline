@@ -1,0 +1,57 @@
+Carbon Monitor Baseline Cross-Validation (2019-2021)
+
+Initializing Carbon Monitor Baseline Cross-Validation (2019-2021)
+
+Carbon Monitor Baseline Cross-Validation Results(2019-2021)
+
+SECTOR: POWER
+  [State/Node Level - Spatial + Temporal Across All States]
+    -> Pearson (r):       0.9868
+    -> Spearman (rho):    0.9818
+  [National Level - Temporal Time-Series Sum]
+    -> Pearson (r):       0.9540
+    -> Spearman (rho):    0.9437
+    -> Z-Score RMSE:      0.3035
+    -> Normalized DTW:    0.2153
+
+SECTOR: TRANSPORT
+  [State/Node Level - Spatial + Temporal Across All States]
+    -> Pearson (r):       0.9584
+    -> Spearman (rho):    0.9503
+  [National Level - Temporal Time-Series Sum]
+    -> Pearson (r):       0.5495
+    -> Spearman (rho):    0.5132
+    -> Z-Score RMSE:      0.9492
+    -> Normalized DTW:    0.5304
+
+SECTOR: INDUSTRY
+  [State/Node Level - Spatial + Temporal Across All States]
+    -> Pearson (r):       0.9778
+    -> Spearman (rho):    0.8159
+  [National Level - Temporal Time-Series Sum]
+    -> Pearson (r):       0.5892
+    -> Spearman (rho):    0.4332
+    -> Z-Score RMSE:      0.9064
+    -> Normalized DTW:    0.4471
+
+SECTOR: RESIDENTIAL
+  [State/Node Level - Spatial + Temporal Across All States]
+    -> Pearson (r):       0.9195
+    -> Spearman (rho):    0.9234
+  [National Level - Temporal Time-Series Sum]
+    -> Pearson (r):       0.9738
+    -> Spearman (rho):    0.9713
+    -> Z-Score RMSE:      0.2287
+    -> Normalized DTW:    0.1260
+
+SECTOR: AVIATION
+  [State/Node Level - Spatial + Temporal Across All States]
+    -> Pearson (r):       0.9130
+    -> Spearman (rho):    0.8754
+  [National Level - Temporal Time-Series Sum]
+    -> Pearson (r):       0.8877
+    -> Spearman (rho):    0.8354
+    -> Z-Score RMSE:      0.4739
+    -> Normalized DTW:    0.2727
+
+Analysis complete. Metrics permanently saved to results\validation_metrics.txt
